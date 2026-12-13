@@ -1,0 +1,28 @@
+{
+  "photos": [],
+  "_schema": {
+    "description": "Add geotagged photos to pin along routes and in chapters. Each entry:",
+    "fields": {
+      "id": "Unique slug, e.g. 'tour2-stage3-lake'",
+      "src": "Path relative to /photos/, e.g. 'tour2/stage3-lake.jpg'",
+      "lat": "Latitude (decimal degrees)",
+      "lng": "Longitude (decimal degrees)",
+      "caption": "Short caption text",
+      "chapter": "Which chapter: 'tour1', 'tour2', 'year', 'outlook'",
+      "stage": "Optional stage number (1-5) for tour photos",
+      "km": "Optional distance along route in km where photo was taken",
+      "date": "ISO date, e.g. '2026-08-30'"
+    },
+    "example": {
+      "id": "tour2-s3-cesenatico",
+      "src": "tour2/cesenatico-harbor.jpg",
+      "lat": 44.2008,
+      "lng": 12.3961,
+      "caption": "Cesenatico harbor at sunset",
+      "chapter": "tour2",
+      "stage": 3,
+      "km": 412,
+      "date": "2026-08-31"
+    }
+  }
+}
